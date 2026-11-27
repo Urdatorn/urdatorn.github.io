@@ -128,3 +128,19 @@ blockquote {
 .navbar .navbar-nav .nav-link {
   padding: .5rem .45rem;
 }
+
+/* Flush-left text (the jolla template centres everything by default) */
+.quarto-about-jolla main,
+.quarto-about-jolla main h1,
+.quarto-about-jolla main h2,
+.quarto-about-jolla main p,
+.quarto-about-jolla main blockquote {
+  text-align: left;
+}
+
+/* DIGPHIL head logo: slightly taller than the square icons so it reads at small size */
+.navbar .nav-logo.nav-logo-digphil {
+  width: auto;
+  height: 1.2rem;
+  vertical-align: -.25em;
+}

@@ -3,6 +3,7 @@ project:
   output-dir: _site
   resources:
     - robots.txt
+    - assets/
 
 website:
   title: "Albin Thörn Cleland"
@@ -26,6 +27,8 @@ website:
         text: '<img class="nav-logo" src="https://cdn.jsdelivr.net/npm/simple-icons@v13/icons/orcid.svg" alt="ORCID" title="ORCID">'
       - href: "https://www.linkedin.com/in/albin-thörn-cleland"
         text: '<img class="nav-logo" src="https://cdn.jsdelivr.net/npm/simple-icons@v13/icons/linkedin.svg" alt="LinkedIn" title="LinkedIn">'
+      - href: "https://www.uu.se/en/department/linguistics-and-philology/study/early-languages-digital-philology"
+        text: '<img class="nav-logo nav-logo-digphil" src="/assets/digphil.png" alt="DIGPHIL – The Swedish Graduate School of Digital Philology" title="DIGPHIL – The Swedish Graduate School of Digital Philology">'
   page-footer:
     left: "© Albin Thörn Cleland 2026"
 
