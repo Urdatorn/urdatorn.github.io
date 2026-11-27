@@ -4,6 +4,16 @@
   --accent: #375b62;
   --paper: #fbfaf7;
   --line: #dce2df;
+  --font: "Lucida Console", "Lucida Sans Typewriter", Monaco, Menlo, Consolas, monospace;
+  --bs-body-font-family: var(--font);
+  --bs-font-sans-serif: var(--font);
+  --bs-font-monospace: var(--font);
+}
+
+/* One typeface everywhere */
+body,
+body * {
+  font-family: var(--font) !important;
 }
 
 html,
@@ -108,39 +118,13 @@ blockquote {
   }
 }
 
-/* Mobile menu: a slim floating bar of icons that overlays the page
-   instead of pushing the content down */
-@media (max-width: 991.98px) {
-  .navbar-collapse {
-    position: absolute;
-    top: calc(100% + .4rem);
-    left: .75rem;
-    z-index: 1050;
-    padding: .2rem .6rem;
-    background: var(--paper);
-    border: 1px solid var(--line);
-    border-radius: .45rem;
-    box-shadow: 0 8px 24px rgb(30 50 55 / 14%);
-  }
+/* Icon row in the navbar: always shown, never collapsed */
+.navbar .navbar-nav {
+  flex-direction: row;
+  flex-wrap: wrap;
+  gap: .25rem;
+}
 
-  .navbar-collapse.collapsing {
-    height: auto !important;
-    transition: none;
-  }
-
-  .navbar-collapse .navbar-nav {
-    flex-direction: row;
-    gap: .35rem;
-    max-height: none;
-    overflow: visible;
-  }
-
-  .navbar-collapse .nav-link {
-    padding: .55rem .5rem;
-  }
-
-  .navbar .nav-logo {
-    width: 1.25rem;
-    height: 1.25rem;
-  }
+.navbar .navbar-nav .nav-link {
+  padding: .5rem .45rem;
 }

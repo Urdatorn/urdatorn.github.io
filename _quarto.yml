@@ -11,8 +11,9 @@ website:
   search: false
   navbar:
     background: light
-    title: "albin thörn cleland"
-    right:
+    title: false
+    collapse: false
+    left:
       - href: "https://github.com/Urdatorn"
         text: '<img class="nav-logo" src="https://cdn.jsdelivr.net/npm/simple-icons@v13/icons/github.svg" alt="GitHub" title="GitHub">'
       - href: "https://huggingface.co/Urdatorn"
